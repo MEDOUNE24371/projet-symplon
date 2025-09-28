@@ -1,0 +1,229 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+  scroll-behavior: smooth; /* défilement fluide */
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077b6;
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: none;
+  background-color: #0096c7;
+}
+
+/* Section accueil */
+.hero {
+  background: linear-gradient(to right, #0077b6, #0096c7);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url('metiers-sans-diplome-requis.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 2.0;
+}
+.btn-Connexion{
+  background-color: orangered;
+  padding:20px;
+  font-weight: bold;
+  color: white; 
+  border-radius: 5px;
+  width: 150px;
+
+}
+.btn-inscription{
+  background-color: blue;
+  padding: 20px;
+  font-weight: bold;
+  color: white;
+  border-radius: 5px;
+  width: 150px;
+}
+.hero h1 {
+  margin-bottom: 10px;
+  padding: 50px;
+}
+.hero p{
+  color: white;
+}
+.btn{
+  text-decoration: none; 
+  color: blue;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.img-accueil{
+  width:100%;
+  align-items: center;
+}
+#apropos{
+  background:linear-gradient(to right, #0077b6, #0096c7);
+  color: white;
+  text-align: center;
+  padding: 90px 40px;
+  width: 93.7%;
+  overflow-wrap:anywhere;
+  font-weight: normal;
+
+}
+#apropos h1{
+  color:white;
+  font-weight: bold;
+}
+.details{
+ display: flex;
+}
+.details p{
+  margin-top: 5px;
+}
+.metiers{
+  margin-left: 80px;
+}
+#metiers {
+  display: block;
+  justify-content: center;
+  text-align: center;
+  margin-right: 120px;
+}
+#metiers h2{
+  color: #0077b6;
+}
+#metiers p{
+  margin-top: 40px;
+}
+.metiers-section{
+  margin-left: 30px;
+  padding: 40px;
+  padding-left: 120px;
+  background-color:#0077b6;
+  overflow: hidden;
+  
+}
+
+.metiers-images{
+display: flex;
+justify-content: center;
+text-align: top;
+gap: 10px;
+margin-top: 50px;
+margin-right: 100px;
+overflow-wrap: anywhere;
+}
+.metiers-images a{
+  color: white;
+  text-decoration: none;
+}
+.metiers-images a:hover{
+  color: black;
+}
+.card{
+  border-radius: 10px;
+  box-shadow: 0 2px 5px white ;
+}
+.btn-chat-bot a{
+  padding: 10px 20px;
+  color: blue;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+}
+.btn-chat:hover{
+  background-color: darkorange;
+}
+
+.monia{
+  color:black ;
+}
+
+/* Formulaire contact */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  background: #0077b6;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: #023e8a;
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+  margin-top: 100px;
+}
+.sociaux{
+  width:35px;
+}
